@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+dev-dist
+coverage
+screenshots
+*.local
+.DS_Store
+.vite
+.idea
+.vscode/*
+!.vscode/extensions.json
